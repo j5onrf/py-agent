@@ -1,3 +1,10 @@
+[![Moved to rs-agent](https://img.shields.io/badge/Moved_to-rs--agent-orange?style=for-the-badge&logo=rust)](https://github.com/j5onrf/rs-agent)
+![Status: Unmaintained](https://img.shields.io/badge/Status-Unmaintained-red?style=for-the-badge)
+
+> **Note:** This Python repository is archived and no longer maintained. Please use the active Rust version at **[https://github.com/j5onrf/rs-agent](https://github.com/j5onrf/rs-agent)**.
+
+---
+
 <br>
 
 <div align="center">
